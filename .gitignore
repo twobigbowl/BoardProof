@@ -1,0 +1,6 @@
+out/
+*.log
+*.eprj3-intro.md
+node_modules/
+.env
+*.local
