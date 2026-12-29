@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BoardProof｜AI原理图与PCB可验证改版工作流</title>
+<style>
+*{box-sizing:border-box}
+body{background:#102936;color:#f6faf9;font:16px/1.65 system-ui,sans-serif;margin:0}
+main{max-width:1350px;padding:4vh 4vw;margin:auto}
+header,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:space-between}
+b{font:700 25px Consolas,monospace;color:#80efd4}
+h1{font-size:clamp(24px,3vw,40px);line-height:1.4;margin:1em 0 .25em}
+p,footer{color:#bcd0d8;margin:0 0 1.4em}
+section{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:16px;align-items:center}
+video{width:100%;aspect-ratio:16/9;background:#081a23;border-radius:8px}
+button{width:100%;text-align:left;display:block;color:#ebf5fa;padding:8px;border:0;background:none;border-radius:5px;font:inherit;font-size:15px;cursor:pointer}
+button:hover,button:focus-visible{background:#244453}
+button[aria-current=true]{background:#80efd4;color:#102936}
+time{display:inline-block;width:58px;font:15px Consolas,monospace}
+a{color:#80efd4;text-underline-offset:4px}
+footer{font-size:14px;margin-top:22px}
+@media(max-width:900px){section{grid-template-columns:1fr}header,footer{font-size:13px}button{padding:10px 6px}}
+</style>
+<main>
+<header><b>BoardProof</b><span>#嘉立创EDA AI生态热身赛</span></header>
+<h1>原理图和 PCB 都通过了 DRC，为什么仍然接反？</h1>
+<p>把六针转接板的 J2 第 2、3 脚同时接反，看看独立接口表怎样找出两张图里相同的错误。</p>
+<section>
+<video id="demo" controls playsinline preload="metadata" src="BoardProof.mp4" aria-label="BoardProof 79 秒中文字幕演示"></video>
+<nav aria-label="跳转到视频章节">
+<button><time>00:00</time>两图同错</button>
+<button><time>00:07</time>冻结接口表与模型提案</button>
+<button><time>00:16</time>原生 CLI 运行记录</button>
+<button><time>00:26</time>原生图纸与错脚定位</button>
+<button><time>00:35</time>修复与复验</button>
+<button><time>00:42</time>越界改线与断铜</button>
+<button><time>00:52</time>线宽选择与无解条件</button>
+<button><time>01:02</time>四层双屏底板本地回归</button>
+<button><time>01:10</time>独立复现</button>
+</nav>
+</section>
+<footer><a href="report.html">查看交互报告，逐脚核对 J2 ↗</a><span>79 秒 · 中文字幕 · 无配音　<a href="BoardProof.mp4" download>下载 MP4</a></span></footer>
+<p>片中展示嘉立创 EDA 原生运行记录、原理图导出图与工程坐标重绘。压降为设计估算，四层板仅比较受保护网络的走线和过孔几何。</p>
+</main>
+<script>
+const player = document.querySelector('video')
+const chapters = [...document.querySelectorAll('button')]
+const times = chapters.map(button => {
+  const [minutes, seconds] = button.querySelector('time').textContent.split(':').map(Number)
+  return 60 * minutes + seconds
+})
+chapters.forEach((button, i) => {
+  button.onclick = () => {
+    player.currentTime = times[i]
+    player.play().catch(() => player.focus())
+  }
+})
+function markChapter() {
+  const current = times.findLastIndex(t => player.currentTime >= t)
+  chapters.forEach((button, i) => button.setAttribute('aria-current', String(i === current)))
+}
+player.ontimeupdate = markChapter
+markChapter()
+</script>
+</html>
