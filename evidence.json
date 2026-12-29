@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-29T03:18:59.420Z",
+  "started": "2026-12-29T03:23:10.391Z",
   "node": "v24.24.0",
   "card": {
     "source": "BP-06",
@@ -43,7 +43,7 @@
     ],
     "tightMV": 1
   },
-  "sha256": "f5458f36542af8666031397b0033f9f3282869f9cec7506d5aaf0fe2ab4f5b05",
+  "sha256": "a2a559bd6234018e98a6d7a2c47db57612850527fa6184accae57ec3f096b9fe",
   "live": true,
   "manufacturing": "BLOCKED",
   "cases": [
@@ -276,9 +276,9 @@
           ]
         ],
         "hashes": {
-          "BoardProof.eprj3": "565be462a3bdcf0d588b634320fbfd8cb92762f5549500817400d974ea489b22",
-          "sch/Bridge/Link.esch2": "4ac73ecf5359666c2627e819e8e98fbd1dbb05f5b92f74b82985d33ff9ae182e",
-          "pcb/Adapter.epcb2": "ac9bcf275a96c59f6b30865e67a482296670d49fa4cf4a26af12cc8c25a1be33"
+          "BoardProof.eprj3": "6a3f579ed0f1fdae5dc302669228849856c4c7dc3bcbc3ada4e6b31457e023e6",
+          "sch/Bridge/Link.esch2": "842da4c4a4dcb23d8f01001c3f7121f915f961acdf6647d3c620679bd8622b30",
+          "pcb/Adapter.epcb2": "c76bb21d2b19a92d97226314b0332c386608ef01034088445528a4d33a7c38a5"
         }
       },
       "native": {
@@ -342,7 +342,7 @@
           "totalCount": 0,
           "failedItems": 0,
           "violations": [],
-          "checkedAt": 1798514351207
+          "checkedAt": 1798514601886
         }
       }
     },
@@ -713,9 +713,9 @@
           ]
         ],
         "hashes": {
-          "BoardProof.eprj3": "cb2c1529f2f8bdbbcac6b65d894f13d31bd8b23a4956d5ac45a66a5cd7c21bbe",
-          "sch/Bridge/Link.esch2": "1481191e4e349b6b285f930a2a29162c1ef5e354b87fa844b65f097669b2239d",
-          "pcb/Adapter.epcb2": "33a83c3a88cd8bd8e3cf3d551833a06b21b2ab3686364a7c99a1d22b7d4eef30"
+          "BoardProof.eprj3": "bbf3745180bc9ced47f28c37addd270cb977c339be233c5b1d6bfc2e1ce3f2ca",
+          "sch/Bridge/Link.esch2": "eadfe4d019895df50a080a19a94aaf383e6cebf3c3bf016e29c1866dd00f0688",
+          "pcb/Adapter.epcb2": "1340ecf5436da751328083e7c0915382d1abd69c4a8c692b108ea772f2f18702"
         }
       },
       "native": {
@@ -779,7 +779,7 @@
           "totalCount": 0,
           "failedItems": 0,
           "violations": [],
-          "checkedAt": 1798514364094
+          "checkedAt": 1798514614421
         }
       }
     },
@@ -1012,9 +1012,9 @@
           ]
         ],
         "hashes": {
-          "BoardProof.eprj3": "ae7169c0a319242e1e4998f9d52fe861013feb60eafdc34b6519a5cabbc1d4f5",
-          "sch/Bridge/Link.esch2": "aa180e0ac0f4aed8aeb53dc5a745aa9a59cad5eb28a9655017f3e7dbea19e426",
-          "pcb/Adapter.epcb2": "ba3cc3dfc5264752176110de339bc2b7b3982e3ac7a4d366f9333e0481978c90"
+          "BoardProof.eprj3": "b2b80770515019f769333acfda42d025cd6416e725704f1df2f3f4700c906f99",
+          "sch/Bridge/Link.esch2": "6dc1d074aea1f95500af675f20c7208e2ea031a2d7c72c5ffa03dd188046cffb",
+          "pcb/Adapter.epcb2": "7941243518a4236130da32b2e5988b4e98a4138fd57719adcedc5b318a844888"
         }
       },
       "native": {
@@ -1078,7 +1078,7 @@
           "totalCount": 0,
           "failedItems": 0,
           "violations": [],
-          "checkedAt": 1798514376724
+          "checkedAt": 1798514626976
         }
       }
     },
@@ -1409,9 +1409,9 @@
           ]
         ],
         "hashes": {
-          "BoardProof.eprj3": "1dea6da1561a6c9701237332950f08a580e2552bd04cb3477ffc6c0b97f9269c",
-          "sch/Bridge/Link.esch2": "47a890c7217e5a956ad67fc4f495f5ce69ec127e7df6cbc5b69cda4f9b03cfad",
-          "pcb/Adapter.epcb2": "d9fc382b19baeab8db375f0f684c64dc0617ada1de7d4cc3bf98e6d1af5b8010"
+          "BoardProof.eprj3": "deeb87578be35109e24e0d66fd06c99285233f8f75a30fcc82e21fca9dd7cb6f",
+          "sch/Bridge/Link.esch2": "e3b6fcf89be84b800a4f54e6a6cb48bf6a6f4a7ad629621879e68511a632463b",
+          "pcb/Adapter.epcb2": "c54f5d989b617a4fbef390e043ab34e972fd1c5ede5953e51c73796753dc0417"
         }
       },
       "native": {
@@ -1475,7 +1475,7 @@
           "totalCount": 0,
           "failedItems": 0,
           "violations": [],
-          "checkedAt": 1798514389383
+          "checkedAt": 1798514639754
         }
       }
     },
@@ -1741,9 +1741,9 @@
           ]
         ],
         "hashes": {
-          "BoardProof.eprj3": "ee2fbc72ae10a46c70cd26dcdab49890b9f2710107aa91c591101522da1cf91f",
-          "sch/Bridge/Link.esch2": "6aaa90e0bccc45073ed26e8bfefd77c45007cfa7260365591b6936ceee51a796",
-          "pcb/Adapter.epcb2": "ff06770c2c55936650a3546126cdfff96195f6ab00361694f11c593b82beae02"
+          "BoardProof.eprj3": "74d6bf7972f8b15a44b7af582d900568e114d49f6acd3b0cfa95632a0a47f060",
+          "sch/Bridge/Link.esch2": "90df53b9c1aa6c2142e8ecda5eaa1a4f89228c1e67fdb50df3bcd1229edc3c07",
+          "pcb/Adapter.epcb2": "3ef53a117d0e4bb78a30a8dd2d2c76e72b8fbbe4fa5231791003eb7e04b24977"
         }
       },
       "native": {
@@ -1838,7 +1838,7 @@
               "globalIndex": "err1"
             }
           ],
-          "checkedAt": 1798514402166
+          "checkedAt": 1798514652295
         }
       }
     },
@@ -2071,9 +2071,9 @@
           ]
         ],
         "hashes": {
-          "BoardProof.eprj3": "565be462a3bdcf0d588b634320fbfd8cb92762f5549500817400d974ea489b22",
-          "sch/Bridge/Link.esch2": "4ac73ecf5359666c2627e819e8e98fbd1dbb05f5b92f74b82985d33ff9ae182e",
-          "pcb/Adapter.epcb2": "ddb5d3457cbb9921105c8c2b77729d32d9034d1d7de7f74cd68cb3c170269f61"
+          "BoardProof.eprj3": "6a3f579ed0f1fdae5dc302669228849856c4c7dc3bcbc3ada4e6b31457e023e6",
+          "sch/Bridge/Link.esch2": "842da4c4a4dcb23d8f01001c3f7121f915f961acdf6647d3c620679bd8622b30",
+          "pcb/Adapter.epcb2": "c0520efc7cf1c8b15f837e10e83da78d692eae6b8990344afb8c18be5466147d"
         }
       },
       "native": {
@@ -2137,7 +2137,7 @@
           "totalCount": 0,
           "failedItems": 0,
           "violations": [],
-          "checkedAt": 1798514414906
+          "checkedAt": 1798514664802
         }
       }
     },
@@ -2217,5 +2217,5 @@
     }
   ],
   "baselineIntact": true,
-  "finished": "2026-12-29T03:20:15.855Z"
+  "finished": "2026-12-29T03:24:25.736Z"
 }
