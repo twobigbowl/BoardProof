@@ -2,7 +2,9 @@
 
 #嘉立创EDA AI生态热身赛
 
-[下载 79 秒演示](docs/BoardProof.mp4) · 下载仓库后，双击 docs/index.html 可按章节播放，打开 docs/report.html 可逐脚核对错板。
+[观看 79 秒分章演示](https://twobigbowl.github.io/BoardProof/) · [逐脚核对错板](https://twobigbowl.github.io/BoardProof/report.html) · [下载 MP4](https://raw.githubusercontent.com/twobigbowl/BoardProof/main/docs/BoardProof.mp4)
+
+离线查看时，下载并解压仓库，双击 docs/index.html 播放视频，打开 docs/report.html 查看交互报告。
 
 **把 J2 的 P、N 在两张图里一起接反，嘉立创 EDA 会报几条 DRC？** 在这里提供的转接板上，答案是零。下图右边的第 2 脚接了 LINK_N，用户要求它直通左边第 2 脚 LINK_P。BoardProof 用独立接口表指出了两处错误。
 
