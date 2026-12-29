@@ -55,6 +55,7 @@ function make(root,plan){
  })
  const footprint=doc('FOOTPRINT',fp,lib,(put,z)=>{
    layers(put)
+   put('CANVAS',{originX:0,originY:0,unit:'mil',gridXSize:5,gridYSize:5,snapXSize:5,snapYSize:5,altSnapXSize:1,altSnapYSize:1,gridType:'OUTLETS',multiGridType:'NONE',multiGridRatio:5,highlightValue:0.5,layerBrightness:'NORMAL'},'CANVAS')
    for(let i=0;i<count;i++)put('PAD',{groupId:0,netName:'',layerId:12,num:String(i+1),centerX:0,centerY:i*100,padAngle:0,hole:{holeType:'ROUND',width:40,height:40},defaultPad:{padType:i?'ELLIPSE':'RECT',width:64,height:64},specialPad:[],padOffsetX:0,padOffsetY:0,relativeAngle:0,plated:true,padType:'NORMAL',topSolderExpansion:null,bottomSolderExpansion:null,topPasteExpansion:null,bottomPasteExpansion:null,locked:false,zIndex:z(),connectMode:null,spokeSpace:null,spokeWidth:null,spokeAngle:null,padLen:0},'pad'+(i+1))
  })
  const symbolSrc=doc('SCH_PAGE',sheet,{title:'Link',schematic:sch,source:'',zIndex:1},(put,z)=>{

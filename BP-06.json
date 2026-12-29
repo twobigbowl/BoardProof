@@ -1,0 +1,42 @@
+{
+  "source": "BP-06",
+  "view": "component",
+  "pin1": "square",
+  "pins": [
+    "GND",
+    "LINK_P",
+    "LINK_N",
+    "CTRL",
+    "VBUS",
+    "SYNC"
+  ],
+  "span": 2400,
+  "allow": [
+    "VBUS"
+  ],
+  "volts": 5,
+  "loadsMW": [
+    600,
+    600
+  ],
+  "branchesMM": [
+    20,
+    30
+  ],
+  "branchWidthMM": 0.5,
+  "copperUM": 35,
+  "tempC": 20,
+  "budgetMV": 30,
+  "widths": [
+    12,
+    20,
+    30,
+    40,
+    60
+  ],
+  "highMW": [
+    1200,
+    1200
+  ],
+  "tightMV": 1
+}
