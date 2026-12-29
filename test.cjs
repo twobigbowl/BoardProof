@@ -28,6 +28,11 @@ function check(r){
  }
 }
 if(require.main===module){
+ const {gate}=require('./gate.cjs')
+ A.equal(gate(fixture,path.join(__dirname,'proposal.json')).decision,'MATCH')
+ const bad=path.join(tmp,'wrong.json')
+ fs.writeFileSync(bad,JSON.stringify({...card,view:'mating'}))
+ A.deepEqual(gate(fixture,bad).conflicts,[{field:'view',reference:'component',proposed:'mating'}])
  const record=run(fixture,out,false)
  check(record)
  A.throws(()=>run(fixture,out,false),/EEXIST/)

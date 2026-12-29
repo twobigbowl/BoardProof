@@ -1,0 +1,2221 @@
+{
+  "started": "2026-12-29T03:18:59.420Z",
+  "node": "v24.24.0",
+  "card": {
+    "source": "BP-06",
+    "view": "component",
+    "pin1": "square",
+    "pins": [
+      "GND",
+      "LINK_P",
+      "LINK_N",
+      "CTRL",
+      "VBUS",
+      "SYNC"
+    ],
+    "span": 2400,
+    "allow": [
+      "VBUS"
+    ],
+    "volts": 5,
+    "loadsMW": [
+      600,
+      600
+    ],
+    "branchesMM": [
+      20,
+      30
+    ],
+    "branchWidthMM": 0.5,
+    "copperUM": 35,
+    "tempC": 20,
+    "budgetMV": 30,
+    "widths": [
+      12,
+      20,
+      30,
+      40,
+      60
+    ],
+    "highMW": [
+      1200,
+      1200
+    ],
+    "tightMV": 1
+  },
+  "sha256": "f5458f36542af8666031397b0033f9f3282869f9cec7506d5aaf0fe2ab4f5b05",
+  "live": true,
+  "manufacturing": "BLOCKED",
+  "cases": [
+    {
+      "mode": "normal",
+      "status": "PASS",
+      "issues": [],
+      "power": {
+        "ma": [
+          120,
+          120
+        ],
+        "totalMA": 240,
+        "branchMV": [
+          2.364342857142857,
+          3.5465142857142857
+        ],
+        "budget": 30,
+        "options": [
+          {
+            "mil": 12,
+            "commonMV": 23.643428571428572,
+            "dropMV": [
+              26.00777142857143,
+              27.189942857142857
+            ],
+            "maxMV": 27.189942857142857,
+            "feasible": true
+          },
+          {
+            "mil": 20,
+            "commonMV": 14.186057142857143,
+            "dropMV": [
+              16.5504,
+              17.73257142857143
+            ],
+            "maxMV": 17.73257142857143,
+            "feasible": true
+          },
+          {
+            "mil": 30,
+            "commonMV": 9.45737142857143,
+            "dropMV": [
+              11.821714285714286,
+              13.003885714285715
+            ],
+            "maxMV": 13.003885714285715,
+            "feasible": true
+          },
+          {
+            "mil": 40,
+            "commonMV": 7.0930285714285715,
+            "dropMV": [
+              9.457371428571427,
+              10.639542857142857
+            ],
+            "maxMV": 10.639542857142857,
+            "feasible": true
+          },
+          {
+            "mil": 60,
+            "commonMV": 4.728685714285715,
+            "dropMV": [
+              7.0930285714285715,
+              8.2752
+            ],
+            "maxMV": 8.2752,
+            "feasible": true
+          }
+        ],
+        "chosen": 12
+      },
+      "actual": {
+        "pins": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pads": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "points": {
+          "J1": {
+            "1": [
+              200,
+              200,
+              "RECT"
+            ],
+            "2": [
+              200,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              200,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              200,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              200,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              200,
+              700,
+              "ELLIPSE"
+            ]
+          },
+          "J2": {
+            "1": [
+              2600,
+              200,
+              "RECT"
+            ],
+            "2": [
+              2600,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              2600,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              2600,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              2600,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              2600,
+              700,
+              "ELLIPSE"
+            ]
+          }
+        },
+        "tracks": [
+          [
+            "CTRL",
+            1,
+            200,
+            500,
+            2600,
+            500,
+            10
+          ],
+          [
+            "GND",
+            1,
+            200,
+            200,
+            2600,
+            200,
+            10
+          ],
+          [
+            "LINK_N",
+            1,
+            200,
+            400,
+            2600,
+            400,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            200,
+            300,
+            2600,
+            300,
+            10
+          ],
+          [
+            "SYNC",
+            1,
+            200,
+            700,
+            2600,
+            700,
+            10
+          ],
+          [
+            "VBUS",
+            1,
+            200,
+            600,
+            2600,
+            600,
+            12
+          ]
+        ],
+        "hashes": {
+          "BoardProof.eprj3": "565be462a3bdcf0d588b634320fbfd8cb92762f5549500817400d974ea489b22",
+          "sch/Bridge/Link.esch2": "4ac73ecf5359666c2627e819e8e98fbd1dbb05f5b92f74b82985d33ff9ae182e",
+          "pcb/Adapter.epcb2": "ac9bcf275a96c59f6b30865e67a482296670d49fa4cf4a26af12cc8c25a1be33"
+        }
+      },
+      "native": {
+        "formats": [
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          },
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        ],
+        "schematic": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pcb": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "schDRC": [],
+        "pcbDRC": {
+          "state": "passed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1798514351207
+        }
+      }
+    },
+    {
+      "mode": "swap",
+      "status": "REJECT",
+      "issues": [
+        {
+          "kind": "PIN",
+          "at": "J2.2",
+          "expected": "LINK_P",
+          "actual": {
+            "SCH": "LINK_N",
+            "PCB": "LINK_N",
+            "CLI-SCH": "LINK_N",
+            "CLI-PCB": "LINK_N"
+          }
+        },
+        {
+          "kind": "PIN",
+          "at": "J2.3",
+          "expected": "LINK_N",
+          "actual": {
+            "SCH": "LINK_P",
+            "PCB": "LINK_P",
+            "CLI-SCH": "LINK_P",
+            "CLI-PCB": "LINK_P"
+          }
+        },
+        {
+          "kind": "LOCK",
+          "removed": [
+            [
+              "LINK_N",
+              1,
+              200,
+              400,
+              2600,
+              400,
+              10
+            ],
+            [
+              "LINK_P",
+              1,
+              200,
+              300,
+              2600,
+              300,
+              10
+            ]
+          ],
+          "added": [
+            [
+              "LINK_N",
+              2,
+              1350,
+              400,
+              1450,
+              300,
+              10
+            ],
+            [
+              "LINK_N",
+              2,
+              1450,
+              300,
+              2600,
+              300,
+              10
+            ],
+            [
+              "LINK_N",
+              2,
+              200,
+              400,
+              1350,
+              400,
+              10
+            ],
+            [
+              "LINK_P",
+              1,
+              1350,
+              300,
+              1450,
+              400,
+              10
+            ],
+            [
+              "LINK_P",
+              1,
+              1450,
+              400,
+              2600,
+              400,
+              10
+            ],
+            [
+              "LINK_P",
+              1,
+              200,
+              300,
+              1350,
+              300,
+              10
+            ]
+          ]
+        }
+      ],
+      "power": {
+        "ma": [
+          120,
+          120
+        ],
+        "totalMA": 240,
+        "branchMV": [
+          2.364342857142857,
+          3.5465142857142857
+        ],
+        "budget": 30,
+        "options": [
+          {
+            "mil": 12,
+            "commonMV": 23.643428571428572,
+            "dropMV": [
+              26.00777142857143,
+              27.189942857142857
+            ],
+            "maxMV": 27.189942857142857,
+            "feasible": true
+          },
+          {
+            "mil": 20,
+            "commonMV": 14.186057142857143,
+            "dropMV": [
+              16.5504,
+              17.73257142857143
+            ],
+            "maxMV": 17.73257142857143,
+            "feasible": true
+          },
+          {
+            "mil": 30,
+            "commonMV": 9.45737142857143,
+            "dropMV": [
+              11.821714285714286,
+              13.003885714285715
+            ],
+            "maxMV": 13.003885714285715,
+            "feasible": true
+          },
+          {
+            "mil": 40,
+            "commonMV": 7.0930285714285715,
+            "dropMV": [
+              9.457371428571427,
+              10.639542857142857
+            ],
+            "maxMV": 10.639542857142857,
+            "feasible": true
+          },
+          {
+            "mil": 60,
+            "commonMV": 4.728685714285715,
+            "dropMV": [
+              7.0930285714285715,
+              8.2752
+            ],
+            "maxMV": 8.2752,
+            "feasible": true
+          }
+        ],
+        "chosen": 12
+      },
+      "actual": {
+        "pins": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_N",
+            "3": "LINK_P",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pads": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_N",
+            "3": "LINK_P",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "points": {
+          "J1": {
+            "1": [
+              200,
+              200,
+              "RECT"
+            ],
+            "2": [
+              200,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              200,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              200,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              200,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              200,
+              700,
+              "ELLIPSE"
+            ]
+          },
+          "J2": {
+            "1": [
+              2600,
+              200,
+              "RECT"
+            ],
+            "2": [
+              2600,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              2600,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              2600,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              2600,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              2600,
+              700,
+              "ELLIPSE"
+            ]
+          }
+        },
+        "tracks": [
+          [
+            "CTRL",
+            1,
+            200,
+            500,
+            2600,
+            500,
+            10
+          ],
+          [
+            "GND",
+            1,
+            200,
+            200,
+            2600,
+            200,
+            10
+          ],
+          [
+            "LINK_N",
+            2,
+            1350,
+            400,
+            1450,
+            300,
+            10
+          ],
+          [
+            "LINK_N",
+            2,
+            1450,
+            300,
+            2600,
+            300,
+            10
+          ],
+          [
+            "LINK_N",
+            2,
+            200,
+            400,
+            1350,
+            400,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            1350,
+            300,
+            1450,
+            400,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            1450,
+            400,
+            2600,
+            400,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            200,
+            300,
+            1350,
+            300,
+            10
+          ],
+          [
+            "SYNC",
+            1,
+            200,
+            700,
+            2600,
+            700,
+            10
+          ],
+          [
+            "VBUS",
+            1,
+            200,
+            600,
+            2600,
+            600,
+            12
+          ]
+        ],
+        "hashes": {
+          "BoardProof.eprj3": "cb2c1529f2f8bdbbcac6b65d894f13d31bd8b23a4956d5ac45a66a5cd7c21bbe",
+          "sch/Bridge/Link.esch2": "1481191e4e349b6b285f930a2a29162c1ef5e354b87fa844b65f097669b2239d",
+          "pcb/Adapter.epcb2": "33a83c3a88cd8bd8e3cf3d551833a06b21b2ab3686364a7c99a1d22b7d4eef30"
+        }
+      },
+      "native": {
+        "formats": [
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          },
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        ],
+        "schematic": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_N",
+            "3": "LINK_P",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pcb": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_N",
+            "3": "LINK_P",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "schDRC": [],
+        "pcbDRC": {
+          "state": "passed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1798514364094
+        }
+      }
+    },
+    {
+      "mode": "repair",
+      "status": "PASS",
+      "issues": [],
+      "power": {
+        "ma": [
+          120,
+          120
+        ],
+        "totalMA": 240,
+        "branchMV": [
+          2.364342857142857,
+          3.5465142857142857
+        ],
+        "budget": 30,
+        "options": [
+          {
+            "mil": 12,
+            "commonMV": 23.643428571428572,
+            "dropMV": [
+              26.00777142857143,
+              27.189942857142857
+            ],
+            "maxMV": 27.189942857142857,
+            "feasible": true
+          },
+          {
+            "mil": 20,
+            "commonMV": 14.186057142857143,
+            "dropMV": [
+              16.5504,
+              17.73257142857143
+            ],
+            "maxMV": 17.73257142857143,
+            "feasible": true
+          },
+          {
+            "mil": 30,
+            "commonMV": 9.45737142857143,
+            "dropMV": [
+              11.821714285714286,
+              13.003885714285715
+            ],
+            "maxMV": 13.003885714285715,
+            "feasible": true
+          },
+          {
+            "mil": 40,
+            "commonMV": 7.0930285714285715,
+            "dropMV": [
+              9.457371428571427,
+              10.639542857142857
+            ],
+            "maxMV": 10.639542857142857,
+            "feasible": true
+          },
+          {
+            "mil": 60,
+            "commonMV": 4.728685714285715,
+            "dropMV": [
+              7.0930285714285715,
+              8.2752
+            ],
+            "maxMV": 8.2752,
+            "feasible": true
+          }
+        ],
+        "chosen": 12
+      },
+      "actual": {
+        "pins": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pads": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "points": {
+          "J1": {
+            "1": [
+              200,
+              200,
+              "RECT"
+            ],
+            "2": [
+              200,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              200,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              200,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              200,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              200,
+              700,
+              "ELLIPSE"
+            ]
+          },
+          "J2": {
+            "1": [
+              2600,
+              200,
+              "RECT"
+            ],
+            "2": [
+              2600,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              2600,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              2600,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              2600,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              2600,
+              700,
+              "ELLIPSE"
+            ]
+          }
+        },
+        "tracks": [
+          [
+            "CTRL",
+            1,
+            200,
+            500,
+            2600,
+            500,
+            10
+          ],
+          [
+            "GND",
+            1,
+            200,
+            200,
+            2600,
+            200,
+            10
+          ],
+          [
+            "LINK_N",
+            1,
+            200,
+            400,
+            2600,
+            400,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            200,
+            300,
+            2600,
+            300,
+            10
+          ],
+          [
+            "SYNC",
+            1,
+            200,
+            700,
+            2600,
+            700,
+            10
+          ],
+          [
+            "VBUS",
+            1,
+            200,
+            600,
+            2600,
+            600,
+            12
+          ]
+        ],
+        "hashes": {
+          "BoardProof.eprj3": "ae7169c0a319242e1e4998f9d52fe861013feb60eafdc34b6519a5cabbc1d4f5",
+          "sch/Bridge/Link.esch2": "aa180e0ac0f4aed8aeb53dc5a745aa9a59cad5eb28a9655017f3e7dbea19e426",
+          "pcb/Adapter.epcb2": "ba3cc3dfc5264752176110de339bc2b7b3982e3ac7a4d366f9333e0481978c90"
+        }
+      },
+      "native": {
+        "formats": [
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          },
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        ],
+        "schematic": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pcb": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "schDRC": [],
+        "pcbDRC": {
+          "state": "passed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1798514376724
+        }
+      }
+    },
+    {
+      "mode": "drift",
+      "status": "REJECT",
+      "issues": [
+        {
+          "kind": "LOCK",
+          "removed": [
+            [
+              "LINK_P",
+              1,
+              200,
+              300,
+              2600,
+              300,
+              10
+            ]
+          ],
+          "added": [
+            [
+              "LINK_P",
+              1,
+              1200,
+              300,
+              1225,
+              275,
+              10
+            ],
+            [
+              "LINK_P",
+              1,
+              1225,
+              275,
+              1575,
+              275,
+              10
+            ],
+            [
+              "LINK_P",
+              1,
+              1575,
+              275,
+              1600,
+              300,
+              10
+            ],
+            [
+              "LINK_P",
+              1,
+              1600,
+              300,
+              2600,
+              300,
+              10
+            ],
+            [
+              "LINK_P",
+              1,
+              200,
+              300,
+              1200,
+              300,
+              10
+            ]
+          ]
+        }
+      ],
+      "power": {
+        "ma": [
+          120,
+          120
+        ],
+        "totalMA": 240,
+        "branchMV": [
+          2.364342857142857,
+          3.5465142857142857
+        ],
+        "budget": 30,
+        "options": [
+          {
+            "mil": 12,
+            "commonMV": 23.643428571428572,
+            "dropMV": [
+              26.00777142857143,
+              27.189942857142857
+            ],
+            "maxMV": 27.189942857142857,
+            "feasible": true
+          },
+          {
+            "mil": 20,
+            "commonMV": 14.186057142857143,
+            "dropMV": [
+              16.5504,
+              17.73257142857143
+            ],
+            "maxMV": 17.73257142857143,
+            "feasible": true
+          },
+          {
+            "mil": 30,
+            "commonMV": 9.45737142857143,
+            "dropMV": [
+              11.821714285714286,
+              13.003885714285715
+            ],
+            "maxMV": 13.003885714285715,
+            "feasible": true
+          },
+          {
+            "mil": 40,
+            "commonMV": 7.0930285714285715,
+            "dropMV": [
+              9.457371428571427,
+              10.639542857142857
+            ],
+            "maxMV": 10.639542857142857,
+            "feasible": true
+          },
+          {
+            "mil": 60,
+            "commonMV": 4.728685714285715,
+            "dropMV": [
+              7.0930285714285715,
+              8.2752
+            ],
+            "maxMV": 8.2752,
+            "feasible": true
+          }
+        ],
+        "chosen": 12
+      },
+      "actual": {
+        "pins": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pads": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "points": {
+          "J1": {
+            "1": [
+              200,
+              200,
+              "RECT"
+            ],
+            "2": [
+              200,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              200,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              200,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              200,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              200,
+              700,
+              "ELLIPSE"
+            ]
+          },
+          "J2": {
+            "1": [
+              2600,
+              200,
+              "RECT"
+            ],
+            "2": [
+              2600,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              2600,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              2600,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              2600,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              2600,
+              700,
+              "ELLIPSE"
+            ]
+          }
+        },
+        "tracks": [
+          [
+            "CTRL",
+            1,
+            200,
+            500,
+            2600,
+            500,
+            10
+          ],
+          [
+            "GND",
+            1,
+            200,
+            200,
+            2600,
+            200,
+            10
+          ],
+          [
+            "LINK_N",
+            1,
+            200,
+            400,
+            2600,
+            400,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            1200,
+            300,
+            1225,
+            275,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            1225,
+            275,
+            1575,
+            275,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            1575,
+            275,
+            1600,
+            300,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            1600,
+            300,
+            2600,
+            300,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            200,
+            300,
+            1200,
+            300,
+            10
+          ],
+          [
+            "SYNC",
+            1,
+            200,
+            700,
+            2600,
+            700,
+            10
+          ],
+          [
+            "VBUS",
+            1,
+            200,
+            600,
+            2600,
+            600,
+            12
+          ]
+        ],
+        "hashes": {
+          "BoardProof.eprj3": "1dea6da1561a6c9701237332950f08a580e2552bd04cb3477ffc6c0b97f9269c",
+          "sch/Bridge/Link.esch2": "47a890c7217e5a956ad67fc4f495f5ce69ec127e7df6cbc5b69cda4f9b03cfad",
+          "pcb/Adapter.epcb2": "d9fc382b19baeab8db375f0f684c64dc0617ada1de7d4cc3bf98e6d1af5b8010"
+        }
+      },
+      "native": {
+        "formats": [
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          },
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        ],
+        "schematic": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pcb": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "schDRC": [],
+        "pcbDRC": {
+          "state": "passed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1798514389383
+        }
+      }
+    },
+    {
+      "mode": "open",
+      "status": "REJECT",
+      "issues": [
+        {
+          "kind": "OPEN",
+          "net": "CTRL"
+        },
+        {
+          "kind": "LOCK",
+          "removed": [
+            [
+              "CTRL",
+              1,
+              200,
+              500,
+              2600,
+              500,
+              10
+            ]
+          ],
+          "added": [
+            [
+              "CTRL",
+              1,
+              200,
+              500,
+              2450,
+              500,
+              10
+            ]
+          ]
+        },
+        {
+          "kind": "DRC"
+        }
+      ],
+      "power": {
+        "ma": [
+          120,
+          120
+        ],
+        "totalMA": 240,
+        "branchMV": [
+          2.364342857142857,
+          3.5465142857142857
+        ],
+        "budget": 30,
+        "options": [
+          {
+            "mil": 12,
+            "commonMV": 23.643428571428572,
+            "dropMV": [
+              26.00777142857143,
+              27.189942857142857
+            ],
+            "maxMV": 27.189942857142857,
+            "feasible": true
+          },
+          {
+            "mil": 20,
+            "commonMV": 14.186057142857143,
+            "dropMV": [
+              16.5504,
+              17.73257142857143
+            ],
+            "maxMV": 17.73257142857143,
+            "feasible": true
+          },
+          {
+            "mil": 30,
+            "commonMV": 9.45737142857143,
+            "dropMV": [
+              11.821714285714286,
+              13.003885714285715
+            ],
+            "maxMV": 13.003885714285715,
+            "feasible": true
+          },
+          {
+            "mil": 40,
+            "commonMV": 7.0930285714285715,
+            "dropMV": [
+              9.457371428571427,
+              10.639542857142857
+            ],
+            "maxMV": 10.639542857142857,
+            "feasible": true
+          },
+          {
+            "mil": 60,
+            "commonMV": 4.728685714285715,
+            "dropMV": [
+              7.0930285714285715,
+              8.2752
+            ],
+            "maxMV": 8.2752,
+            "feasible": true
+          }
+        ],
+        "chosen": 12
+      },
+      "actual": {
+        "pins": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pads": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "points": {
+          "J1": {
+            "1": [
+              200,
+              200,
+              "RECT"
+            ],
+            "2": [
+              200,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              200,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              200,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              200,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              200,
+              700,
+              "ELLIPSE"
+            ]
+          },
+          "J2": {
+            "1": [
+              2600,
+              200,
+              "RECT"
+            ],
+            "2": [
+              2600,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              2600,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              2600,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              2600,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              2600,
+              700,
+              "ELLIPSE"
+            ]
+          }
+        },
+        "tracks": [
+          [
+            "CTRL",
+            1,
+            200,
+            500,
+            2450,
+            500,
+            10
+          ],
+          [
+            "GND",
+            1,
+            200,
+            200,
+            2600,
+            200,
+            10
+          ],
+          [
+            "LINK_N",
+            1,
+            200,
+            400,
+            2600,
+            400,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            200,
+            300,
+            2600,
+            300,
+            10
+          ],
+          [
+            "SYNC",
+            1,
+            200,
+            700,
+            2600,
+            700,
+            10
+          ],
+          [
+            "VBUS",
+            1,
+            200,
+            600,
+            2600,
+            600,
+            12
+          ]
+        ],
+        "hashes": {
+          "BoardProof.eprj3": "ee2fbc72ae10a46c70cd26dcdab49890b9f2710107aa91c591101522da1cf91f",
+          "sch/Bridge/Link.esch2": "6aaa90e0bccc45073ed26e8bfefd77c45007cfa7260365591b6936ceee51a796",
+          "pcb/Adapter.epcb2": "ff06770c2c55936650a3546126cdfff96195f6ab00361694f11c593b82beae02"
+        }
+      },
+      "native": {
+        "formats": [
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          },
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        ],
+        "schematic": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pcb": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "schDRC": [],
+        "pcbDRC": {
+          "state": "failed",
+          "totalCount": 2,
+          "failedItems": 0,
+          "violations": [
+            {
+              "ruleName": "Common",
+              "errorType": "No Connection",
+              "layerIds": [
+                1
+              ],
+              "position": {
+                "x": 1325,
+                "y": 500
+              },
+              "obj1": "eec78e5794ff762b",
+              "obj1Type": "Track",
+              "explanation": "Common",
+              "globalIndex": "err0"
+            },
+            {
+              "ruleName": "Common",
+              "errorType": "No Connection",
+              "layerIds": [
+                12
+              ],
+              "position": {
+                "x": 2600,
+                "y": 500
+              },
+              "obj1": "7479ba01b2daa2b9pad4",
+              "obj1Type": "TH Pad",
+              "explanation": "Common",
+              "globalIndex": "err1"
+            }
+          ],
+          "checkedAt": 1798514402166
+        }
+      }
+    },
+    {
+      "mode": "load",
+      "status": "PASS",
+      "issues": [],
+      "power": {
+        "ma": [
+          240,
+          240
+        ],
+        "totalMA": 480,
+        "branchMV": [
+          4.728685714285714,
+          7.0930285714285715
+        ],
+        "budget": 30,
+        "options": [
+          {
+            "mil": 12,
+            "commonMV": 47.286857142857144,
+            "dropMV": [
+              52.01554285714286,
+              54.37988571428571
+            ],
+            "maxMV": 54.37988571428571,
+            "feasible": false
+          },
+          {
+            "mil": 20,
+            "commonMV": 28.372114285714286,
+            "dropMV": [
+              33.1008,
+              35.46514285714286
+            ],
+            "maxMV": 35.46514285714286,
+            "feasible": false
+          },
+          {
+            "mil": 30,
+            "commonMV": 18.91474285714286,
+            "dropMV": [
+              23.643428571428572,
+              26.00777142857143
+            ],
+            "maxMV": 26.00777142857143,
+            "feasible": true
+          },
+          {
+            "mil": 40,
+            "commonMV": 14.186057142857143,
+            "dropMV": [
+              18.914742857142855,
+              21.279085714285713
+            ],
+            "maxMV": 21.279085714285713,
+            "feasible": true
+          },
+          {
+            "mil": 60,
+            "commonMV": 9.45737142857143,
+            "dropMV": [
+              14.186057142857143,
+              16.5504
+            ],
+            "maxMV": 16.5504,
+            "feasible": true
+          }
+        ],
+        "chosen": 30
+      },
+      "actual": {
+        "pins": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pads": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "points": {
+          "J1": {
+            "1": [
+              200,
+              200,
+              "RECT"
+            ],
+            "2": [
+              200,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              200,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              200,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              200,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              200,
+              700,
+              "ELLIPSE"
+            ]
+          },
+          "J2": {
+            "1": [
+              2600,
+              200,
+              "RECT"
+            ],
+            "2": [
+              2600,
+              300,
+              "ELLIPSE"
+            ],
+            "3": [
+              2600,
+              400,
+              "ELLIPSE"
+            ],
+            "4": [
+              2600,
+              500,
+              "ELLIPSE"
+            ],
+            "5": [
+              2600,
+              600,
+              "ELLIPSE"
+            ],
+            "6": [
+              2600,
+              700,
+              "ELLIPSE"
+            ]
+          }
+        },
+        "tracks": [
+          [
+            "CTRL",
+            1,
+            200,
+            500,
+            2600,
+            500,
+            10
+          ],
+          [
+            "GND",
+            1,
+            200,
+            200,
+            2600,
+            200,
+            10
+          ],
+          [
+            "LINK_N",
+            1,
+            200,
+            400,
+            2600,
+            400,
+            10
+          ],
+          [
+            "LINK_P",
+            1,
+            200,
+            300,
+            2600,
+            300,
+            10
+          ],
+          [
+            "SYNC",
+            1,
+            200,
+            700,
+            2600,
+            700,
+            10
+          ],
+          [
+            "VBUS",
+            1,
+            200,
+            600,
+            2600,
+            600,
+            30
+          ]
+        ],
+        "hashes": {
+          "BoardProof.eprj3": "565be462a3bdcf0d588b634320fbfd8cb92762f5549500817400d974ea489b22",
+          "sch/Bridge/Link.esch2": "4ac73ecf5359666c2627e819e8e98fbd1dbb05f5b92f74b82985d33ff9ae182e",
+          "pcb/Adapter.epcb2": "ddb5d3457cbb9921105c8c2b77729d32d9034d1d7de7f74cd68cb3c170269f61"
+        }
+      },
+      "native": {
+        "formats": [
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          },
+          {
+            "error": 0,
+            "warning": 0,
+            "info": 1,
+            "byCode": {
+              "REF_UNVERIFIABLE": 1
+            }
+          }
+        ],
+        "schematic": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "pcb": {
+          "J1": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          },
+          "J2": {
+            "1": "GND",
+            "2": "LINK_P",
+            "3": "LINK_N",
+            "4": "CTRL",
+            "5": "VBUS",
+            "6": "SYNC"
+          }
+        },
+        "schDRC": [],
+        "pcbDRC": {
+          "state": "passed",
+          "totalCount": 0,
+          "failedItems": 0,
+          "violations": [],
+          "checkedAt": 1798514414906
+        }
+      }
+    },
+    {
+      "mode": "tight",
+      "power": {
+        "ma": [
+          240,
+          240
+        ],
+        "totalMA": 480,
+        "branchMV": [
+          4.728685714285714,
+          7.0930285714285715
+        ],
+        "budget": 1,
+        "options": [
+          {
+            "mil": 12,
+            "commonMV": 47.286857142857144,
+            "dropMV": [
+              52.01554285714286,
+              54.37988571428571
+            ],
+            "maxMV": 54.37988571428571,
+            "feasible": false
+          },
+          {
+            "mil": 20,
+            "commonMV": 28.372114285714286,
+            "dropMV": [
+              33.1008,
+              35.46514285714286
+            ],
+            "maxMV": 35.46514285714286,
+            "feasible": false
+          },
+          {
+            "mil": 30,
+            "commonMV": 18.91474285714286,
+            "dropMV": [
+              23.643428571428572,
+              26.00777142857143
+            ],
+            "maxMV": 26.00777142857143,
+            "feasible": false
+          },
+          {
+            "mil": 40,
+            "commonMV": 14.186057142857143,
+            "dropMV": [
+              18.914742857142855,
+              21.279085714285713
+            ],
+            "maxMV": 21.279085714285713,
+            "feasible": false
+          },
+          {
+            "mil": 60,
+            "commonMV": 9.45737142857143,
+            "dropMV": [
+              14.186057142857143,
+              16.5504
+            ],
+            "maxMV": 16.5504,
+            "feasible": false
+          }
+        ],
+        "chosen": null
+      },
+      "issues": [
+        {
+          "kind": "NO_SOLUTION"
+        }
+      ],
+      "status": "REJECT"
+    }
+  ],
+  "baselineIntact": true,
+  "finished": "2026-12-29T03:20:15.855Z"
+}
